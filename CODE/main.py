@@ -1682,6 +1682,6 @@ while running:
     fps_text = fps_font.render(f"FPS: {int(fps)}", False, (255, 255, 255))
     screen.blit(fps_text, (17, 675))
 
-    bean.score = 100000000
+
     pygame.display.flip()
     clock.tick(60)
